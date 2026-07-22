@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Title: Chemical Handling Regulation Citation ID: OSHA-1910.1200 Content: Handling hazardous chemicals requires personal protective equipment (PPE) for chemical exposure protection, including chemical-resistant nitrile gloves, chemical splash goggles, and apron. Safety Data Sheets (SDS) must be immediately accessible to all workers in the chemical plant. Eyewash stations and safety showers must be inspected weekly and placed within 10 seconds travel distance of chemical handling zones.",
+    "metadata": {
+      "source_filename": "chemical_handling.txt",
+      "section": "Section 1",
+      "page": 1,
+      "doc_type": "text",
+      "citation_id": "OSHA-1910.1200"
+    }
+  },
+  {
+    "text": "OSHA Standard 1910.146 - Confined Space Entry Regulations Section 1: Atmospheric Testing Confined space entry requires comprehensive atmospheric testing for oxygen levels, combustible gases, and toxic vapors prior to worker entry. Oxygen levels must be maintained between 19.5% and 23.5%. Combustible gas concentration must not exceed 10% of the Lower Explosive Limit (LEL). Continuous forced air ventilation is mandatory during occupancy. Section 2: Entry Permits A signed entry permit must be verified by a safety supervisor before any employee enters a permit-required confined space. The permit authorizes entry for a specific window and designates an attendant outside the space.",
+    "metadata": {
+      "source_filename": "confined_space.txt",
+      "section": "Section 1",
+      "page": 1,
+      "doc_type": "text",
+      "citation_id": "confined_space.txt"
+    }
+  },
+  {
+    "text": "Title: Electrical Safety Regulation Citation ID: OSHA-1910.303 Content: Working on or near electrical panels or energized parts requires mandatory Lockout/Tagout (LOTO) protocols. Workers must verify isolation before initiating maintenance. Maintain at least 3 feet of clear workspace in front of all panels. Wear rated dielectric safety footwear, insulated gloves, and arc flash protective face shields.",
+    "metadata": {
+      "source_filename": "electrical_safety.txt",
+      "section": "Section 1",
+      "page": 1,
+      "doc_type": "text",
+      "citation_id": "OSHA-1910.303"
+    }
+  },
+  {
+    "text": "Title: Fire Safety Regulation Citation ID: OSHA-1910.157 Content: Under fire safety standards, proper fire extinguisher types must be placed relative to fire hazards. Class A extinguishers are for trash, wood, paper. Class B are for liquids. Class C are for electrical systems. Class D are for combustible metals. Clear evacuation procedures must be displayed. Emergency exit routes must remain unobstructed at all times. All workers must participate in annual fire evacuation drills.",
+    "metadata": {
+      "source_filename": "fire_safety.txt",
+      "section": "Section 1",
+      "page": 1,
+      "doc_type": "text",
+      "citation_id": "OSHA-1910.157"
+    }
+  },
+  {
+    "text": "OSHA Standard 1910.252 - General Welding, Cutting, and Brazing (Hot Work) Section 1: Fire Prevention Hot Work operations (welding, cutting, grinding) shall be authorized only after verifying that fire extinguishers are fully charged and available at the station. All combustible materials must be moved or shielded within a 35-foot radius. Section 2: Fire Watch Requirements A dedicated fire watch personnel must be stationed in the immediate area during hot work and remain in place for at least 30 minutes after operations are completed. Active gas monitoring is required to detect potential combustion precursors or leaks in high-temperature zones.",
+    "metadata": {
+      "source_filename": "hot_work.txt",
+      "section": "Section 1",
+      "page": 1,
+      "doc_type": "text",
+      "citation_id": "hot_work.txt"
+    }
+  },
+  {
+    "text": "OSHA Standard 1910.132 - Personal Protective Equipment (PPE) Guidelines Section 1: Core Equipment All personnel entering active industrial zones, including construction and machinery maintenance regions, must wear approved hard hats (helmets) and high-visibility safety vests. Safety vests must comply with ANSI/ISEA 107 Class 2 specifications. Section 2: Respiratory Protection by Zone Specific zones with potential chemical vapors or dust hazards require respiratory protection (masks). In any zone flagged as mask-required (e.g. BoilerRoom, ChemicalStorage), failure to wear a fitted particulate or chemical respirator mask constitutes a high-severity safety compliance violation.",
+    "metadata": {
+      "source_filename": "ppe_standards.txt",
+      "section": "Section 1",
+      "page": 1,
+      "doc_type": "text",
+      "citation_id": "ppe_standards.txt"
+    }
+  }
+]

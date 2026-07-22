@@ -1,0 +1,64 @@
+version: "3.8"
+
+services:
+  mongo:
+    image: mongo:6.0
+    container_name: safevision-mongo
+    networks:
+      - safevision-network
+    volumes:
+      - mongo-data:/data/db
+    expose:
+      - "27017"
+
+  ai-engine:
+    build:
+      context: .
+      dockerfile: apps/ai-engine/Dockerfile
+    container_name: safevision-ai-engine
+    networks:
+      - safevision-network
+    expose:
+      - "8000"
+    environment:
+      - PORT=8000
+      - MONGO_URI=mongodb://mongo:27017/safevision
+    depends_on:
+      - mongo
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    container_name: safevision-api
+    ports:
+      - "4000:4000"
+    networks:
+      - safevision-network
+    environment:
+      - PORT=4000
+      - MONGO_URI=mongodb://mongo:27017/safevision
+      - JWT_ACCESS_SECRET=default_access_secret_12345
+      - JWT_REFRESH_SECRET=default_refresh_secret_12345
+      - INTERNAL_API_KEY=internal_api_key_secure_xyz
+    depends_on:
+      - mongo
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    container_name: safevision-web
+    ports:
+      - "80:80"
+    networks:
+      - safevision-network
+    depends_on:
+      - api
+
+networks:
+  safevision-network:
+    driver: bridge
+
+volumes:
+  mongo-data:

@@ -1,0 +1,3 @@
+Title: Electrical Safety Regulation
+Citation ID: OSHA-1910.303
+Content: Working on or near electrical panels or energized parts requires mandatory Lockout/Tagout (LOTO) protocols. Workers must verify isolation before initiating maintenance. Maintain at least 3 feet of clear workspace in front of all panels. Wear rated dielectric safety footwear, insulated gloves, and arc flash protective face shields.

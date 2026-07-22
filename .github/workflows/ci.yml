@@ -1,0 +1,56 @@
+name: SafeVision AI CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js Environment
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install pnpm Package Manager
+        uses: pnpm/action-setup@v3
+        with:
+          version: 9
+
+      - name: Install Node Dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Shared Types
+        run: pnpm --filter shared-types build
+
+      - name: Frontend Compilation Check
+        run: pnpm --filter web build
+
+      - name: Run Frontend Tests
+        run: pnpm --filter web test
+
+      - name: API Compilation Check
+        run: pnpm --filter api build
+
+      - name: Run API Tests
+        run: pnpm --filter api test
+
+      - name: Setup Python Runtime
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r apps/ai-engine/requirements.txt pytest
+
+      - name: Run AI Engine Tests
+        run: |
+          pytest apps/ai-engine/tests/ -v

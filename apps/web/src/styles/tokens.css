@@ -1,0 +1,33 @@
+:root {
+  /* Colors - Light Theme default variables */
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent: #4f46e5;
+
+  /* Risk Color Palette Tokens */
+  --color-safe: #10b981;       /* Green */
+  --color-low: #06b6d4;        /* Cyan/Teal */
+  --color-moderate: #f59e0b;   /* Amber */
+  --color-high: #f97316;       /* Orange */
+  --color-critical: #ef4444;   /* Red */
+}
+
+.dark {
+  /* Colors - Dark Theme variables override */
+  --background: #020617;
+  --surface: #0f172a;
+  --border: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent: #6366f1;
+
+  /* Risk Color Palette Tokens (slightly adjusted for Dark Mode visibility) */
+  --color-safe: #34d399;
+  --color-low: #22d3ee;
+  --color-moderate: #fbbf24;
+  --color-high: #fb923c;
+  --color-critical: #f87171;
+}

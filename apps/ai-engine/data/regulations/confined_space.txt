@@ -1,0 +1,6 @@
+OSHA Standard 1910.146 - Confined Space Entry Regulations
+Section 1: Atmospheric Testing
+Confined space entry requires comprehensive atmospheric testing for oxygen levels, combustible gases, and toxic vapors prior to worker entry. Oxygen levels must be maintained between 19.5% and 23.5%. Combustible gas concentration must not exceed 10% of the Lower Explosive Limit (LEL). Continuous forced air ventilation is mandatory during occupancy.
+
+Section 2: Entry Permits
+A signed entry permit must be verified by a safety supervisor before any employee enters a permit-required confined space. The permit authorizes entry for a specific window and designates an attendant outside the space.

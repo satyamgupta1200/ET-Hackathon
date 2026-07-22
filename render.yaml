@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: safevision-api
+    env: docker
+    dockerfilePath: apps/api/Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        sync: false
+      - key: JWT_REFRESH_SECRET
+        sync: false
+      - key: INTERNAL_API_KEY
+        sync: false
+
+  - type: web
+    name: safevision-ai-engine
+    env: docker
+    dockerfilePath: apps/ai-engine/Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: INTERNAL_API_KEY
+        sync: false

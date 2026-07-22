@@ -1,0 +1,6 @@
+OSHA Standard 1910.132 - Personal Protective Equipment (PPE) Guidelines
+Section 1: Core Equipment
+All personnel entering active industrial zones, including construction and machinery maintenance regions, must wear approved hard hats (helmets) and high-visibility safety vests. Safety vests must comply with ANSI/ISEA 107 Class 2 specifications.
+
+Section 2: Respiratory Protection by Zone
+Specific zones with potential chemical vapors or dust hazards require respiratory protection (masks). In any zone flagged as mask-required (e.g. BoilerRoom, ChemicalStorage), failure to wear a fitted particulate or chemical respirator mask constitutes a high-severity safety compliance violation.

@@ -1,0 +1,6 @@
+OSHA Standard 1910.252 - General Welding, Cutting, and Brazing (Hot Work)
+Section 1: Fire Prevention
+Hot Work operations (welding, cutting, grinding) shall be authorized only after verifying that fire extinguishers are fully charged and available at the station. All combustible materials must be moved or shielded within a 35-foot radius.
+
+Section 2: Fire Watch Requirements
+A dedicated fire watch personnel must be stationed in the immediate area during hot work and remain in place for at least 30 minutes after operations are completed. Active gas monitoring is required to detect potential combustion precursors or leaks in high-temperature zones.

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <rect width="800" height="600" fill="#0f172a" rx="10"/>
+  
+  <!-- Grid pattern overlay -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#grid)" />
+
+  <!-- Zone Areas -->
+  <!-- Zone 1: Boiler Room -->
+  <rect x="50" y="50" width="220" height="200" rx="8" fill="#f43f5e" fill-opacity="0.05" stroke="#f43f5e" stroke-width="2" stroke-dasharray="4"/>
+  <text x="60" y="80" fill="#f43f5e" font-family="sans-serif" font-size="14" font-weight="bold">BOILER ROOM</text>
+
+  <!-- Zone 2: Assembly Line -->
+  <rect x="320" y="50" width="430" height="200" rx="8" fill="#10b981" fill-opacity="0.05" stroke="#10b981" stroke-width="2"/>
+  <text x="330" y="80" fill="#10b981" font-family="sans-serif" font-size="14" font-weight="bold">ASSEMBLY ZONE</text>
+
+  <!-- Zone 3: Storage Yard -->
+  <rect x="50" y="300" width="320" height="250" rx="8" fill="#06b6d4" fill-opacity="0.05" stroke="#06b6d4" stroke-width="2"/>
+  <text x="60" y="330" fill="#06b6d4" font-family="sans-serif" font-size="14" font-weight="bold">STORAGE YARD</text>
+
+  <!-- Zone 4: Chemical Warehouse -->
+  <rect x="420" y="300" width="330" height="250" rx="8" fill="#f59e0b" fill-opacity="0.05" stroke="#f59e0b" stroke-width="2" stroke-dasharray="2"/>
+  <text x="430" y="330" fill="#f59e0b" font-family="sans-serif" font-size="14" font-weight="bold">CHEMICAL WAREHOUSE</text>
+</svg>

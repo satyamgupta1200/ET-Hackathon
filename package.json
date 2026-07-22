@@ -1,0 +1,18 @@
+{
+  "name": "safevision-ai-monorepo",
+  "version": "1.0.0",
+  "description": "SafeVision AI complete monorepo skeleton.",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -p \"[{name}]\" -n \"web,api,ai\" -c \"cyan,green,yellow\" \"pnpm --filter web dev\" \"pnpm --filter api dev\" \"pnpm --filter ai-engine dev\"",
+    "build": "pnpm --filter shared-types build && pnpm --filter api build && pnpm --filter web build",
+    "seed": "pnpm --filter api seed",
+    "simulate": "pnpm --filter api simulate",
+    "health": "curl http://localhost:4000/health && curl http://localhost:8000/health",
+    "check": "cd apps/web && pnpm build && echo 'Frontend build OK'"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "packageManager": "pnpm@9.1.0"
+}
